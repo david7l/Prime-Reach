@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Prime Reach</title>
+
+  <!-- Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* CONTACT PAGE */
+    .contact {
+      max-width: 1200px;
+      margin: auto;
+      padding: 8rem 1.5rem 6rem;
+    }
+
+    .contact__header {
+      text-align: center;
+      margin-bottom: 4rem;
+    }
+
+    .contact__header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .contact__header p {
+      max-width: 650px;
+      margin: auto;
+      font-size: 1.1rem;
+      color: var(--text-dark);
+      line-height: 1.8;
+    }
+
+    .contact__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .contact__card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 2.5rem 2rem;
+      text-align: center;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .contact__card:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .contact__card i {
+      font-size: 2.5rem;
+      color: #C4B454;
+      margin-bottom: 1rem;
+    }
+
+    .contact__card h3 {
+      font-size: 1.3rem;
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+
+    .contact__card p,
+    .contact__card a {
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    .contact__card a {
+      display: inline-block;
+      margin-top: 0.5rem;
+      font-weight: 600;
+      color: var(--white);
+      cursor: pointer;
+    }
+
+    .contact__cta {
+      margin-top: 5rem;
+      text-align: center;
+    }
+
+    .contact__cta h2 {
+      font-size: 2.2rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 1rem;
+    }
+
+    .contact__cta p {
+      max-width: 600px;
+      margin: auto;
+      color: var(--text-dark);
+      margin-bottom: 2rem;
+    }
+
+    .contact__cta a {
+      display: inline-block;
+      padding: 1rem 2.5rem;
+      border-radius: 50px;
+      background-color: var(--primary-color);
+      color: var(--white);
+      font-weight: 700;
+      transition: 0.3s;
+    }
+
+    /* BOOKING MODAL */
+    .booking__overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.75);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9999;
+    }
+
+    .booking__modal {
+      background: #0d0f1a;
+      padding: 2.5rem;
+      border-radius: 20px;
+      max-width: 420px;
+      width: 100%;
+      color: var(--white);
+      position: relative;
+    }
+
+    .booking__modal h2 {
+      margin-bottom: 0.5rem;
+    }
+
+    .booking__modal p {
+      color: var(--text-dark);
+      margin-bottom: 1.2rem;
+    }
+
+    .booking__modal label {
+      display: block;
+      margin: 0.8rem 0 0.4rem;
+    }
+
+    .booking__modal input,
+    .booking__modal select {
+      width: 100%;
+      padding: 0.8rem;
+      border-radius: 10px;
+      border: none;
+      background: #1a1d2e;
+      color: white;
+    }
+
+    .booking__modal button {
+      width: 100%;
+      margin-top: 1.4rem;
+      padding: 0.9rem;
+      border-radius: 50px;
+      background: var(--primary-color);
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .booking__error {
+      color: #ff6b6b;
+      font-size: 0.9rem;
+      margin-top: 0.4rem;
+    }
+
+    .booking__close {
+      position: absolute;
+      top: 12px;
+      right: 16px;
+      font-size: 1.8rem;
+      cursor: pointer;
+    }
+  </style>
+
+  <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav__header">
+    <div class="nav__logo">
+      <a href="index.html">
+        <img src="transparent logo.png" alt="PR logo">
+      </a>
+    </div>
+    <div class="nav__menu__btn" id="menu-btn">
+      <i class="ri-menu-4-line"></i>
+    </div>
+  </div>
+
+  <ul class="nav__links" id="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="service.html">SERVICE</a></li>
+    <li><a href="portfolio.html">PORTFOLIO</a></li>
+    <li><a href="contactus.html">CONTACT US</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+  </ul>
+</nav>
+
+<!-- CONTACT -->
+<section class="contact">
+  <div class="contact__header">
+    <h1>Let’s Talk Growth</h1>
+    <p>If you're serious about turning attention into customers, this is where it starts.</p>
+  </div>
+
+  <div class="contact__grid">
+
+    <div class="contact__card">
+      <i class="ri-calendar-line"></i>
+      <h3>Email us</h3>
+      <p>Contact us directly via emailing</p>
+      <a href="https://mail.google.com/mail/?view=cm&to=primereach.int@gmail.com">
+  primereach.int@gmail.com
+</a>
+
+    </div>
+
+    <div class="contact__card">
+      <i class="ri-phone-line"></i>
+      <h3>Call Us</h3>
+      <p>Prefer speaking directly?</p>
+      <a href="tel:0767362048">076 736 2048</a>
+    </div>
+
+    <div class="contact__card">
+      <i class="ri-instagram-line"></i>
+      <h3>Instagram DM</h3>
+      <p>Quick questions or collaborations.</p>
+      <a href="https://www.instagram.com/prime.reach.co" target="_blank">Message Us →</a>
+    </div>
+
+  </div>
+
+  <div class="contact__cta">
+    <h2>Ready to Get Real Customers?</h2>
+    <p>We build systems that convert — not vanity metrics.</p>
+    <h1><span class="pilot-text">WE PILOT BUSINESSES INTO THE DIGITAL WORLD!</span></h1>
+  </div>
+</section>
+
+<footer>© 2026 Prime Reach. All rights reserved.</footer>
+
+
+</body>
+</html>

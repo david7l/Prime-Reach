@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Services | Prime Reach</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Remix Icons (same as home) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- Main CSS (same as home) -->
+  <link rel="stylesheet" href="styles.css"/>
+
+  <style>
+    /* PAGE-SPECIFIC STYLES ONLY */
+    body {
+      
+      font-family: "Space Grotesk", sans-serif;
+    }
+
+    .hero {
+      padding: 80px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .hero h2 {
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      opacity: 0.9;
+      max-width: 700px;
+    }
+
+    .services {
+      padding: 80px;
+      background: rgba(255, 255, 255, 0.05);
+    }
+
+    .services h3 {
+      text-align: center;
+      font-size: 36px;
+      margin-bottom: 50px;
+    }
+
+    .service-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .service-card {
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 18px;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .service-card h4 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .service-card p {
+      font-size: 15px;
+      opacity: 0.9;
+      line-height: 1.6;
+    }
+
+    .cta {
+      text-align: center;
+      padding: 80px 20px;
+    }
+
+    .cta h3 {
+      font-size: 34px;
+      margin-bottom: 20px;
+    }
+
+    .cta a {
+      display: inline-block;
+      padding: 15px 40px;
+      background: #facc15;
+      color: #000;
+      text-decoration: none;
+      border-radius: 40px;
+      font-weight: 600;
+      transition: transform 0.3s ease;
+    }
+
+    .cta a:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+      opacity: 0.8;
+    }
+
+    @media (max-width: 768px) {
+      .hero, .services {
+        padding: 40px 25px;
+      }
+
+      .hero h2 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV (MATCHES HOME PAGE EXACTLY) -->
+  <nav>
+  <div class="nav__header">
+    <div class="nav__logo">
+      <a href="index.html">
+        <img src="transparent logo.png" alt="PR logo">
+      </a>
+    </div>
+
+    <div class="nav__menu__btn" id="menu-btn">
+      <i class="ri-menu-4-line"></i>
+    </div>
+  </div>
+
+  <ul class="nav__links" id="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="service.html">SERVICE</a></li>
+    <li><a href="portfolio.html">PORTFOLIO</a></li>
+    <li><a href="contactus.html">CONTACT US</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+  </ul>
+</nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h2>Our Services</h2>
+    <p>
+      We help local brands turn short-form content into real customers.
+      No fluff. No vanity metrics. Just clear strategy and measurable growth.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services">
+    <h3>What We Do Best</h3>
+
+    <div class="service-grid">
+      <div class="service-card">
+        <h4>Short-Form Content Strategy</h4>
+        <p>
+         Custom content strategies built around your business goals.
+We script each idea with intent, plan posting formats,
+and design content that attracts the right audience
+while positioning your brand as premium and trustworthy.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h4>Content Creation & Editing</h4>
+        <p>
+         From scripting to shooting and final edits,
+every video is crafted with high-end visuals,
+clean pacing, strong hooks, and polished captions
+designed to hold attention and elevate your brand.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h4>Local Brand Growth</h4>
+        <p>
+         We help local businesses stand out in competitive markets.
+Through consistent, high-quality content and positioning,
+we build authority, trust, and visibility
+so your brand becomes the obvious local choice.
+        </p>
+      </div>
+
+      <div class="service-card">
+        <h4>Lead Generation</h4>
+        <p>
+          Content designed to convert viewers into real inquiries.
+Clear calls-to-action, strategic messaging, and premium visuals
+that drive DMs, booked calls,
+and measurable business growth.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h3>Ready to Get Real Customers?</h3>
+    <a href="contactus.html">CONTACT US</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Prime Reach. All rights reserved.
+  </footer>
+
+  <!-- JS (same as home) -->
+  <script defer src="main.js"></script>
+
+
+</body>
+</html>

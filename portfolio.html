@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <title>Portfolio | Prime Reach</title>
+
+  <style>
+
+    .body {
+      background-color: azure;
+    }
+    /* PAGE-SPECIFIC STYLES */
+    .portfolio {
+      max-width: var(--max-width);
+      margin: auto;
+      padding: 6rem 1rem 4rem;
+    }
+
+    .portfolio h2 {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+      text-align: center;
+    }
+
+    .portfolio p {
+      text-align: center;
+      color: var(--text-dark);
+      opacity: 0.9;
+      max-width: 700px;
+      margin: auto;
+      margin-bottom: 4rem;
+      line-height: 1.7;
+    }
+
+    .portfolio__grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .portfolio__card {
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      overflow: hidden;
+      transition: transform 0.4s ease, background 0.4s ease;
+    }
+
+    .portfolio__card:hover {
+      transform: translateY(-10px);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .portfolio__card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .portfolio__content {
+      padding: 1.5rem;
+    }
+
+    .portfolio__content h4 {
+      font-size: 1.3rem;
+      margin-bottom: 0.5rem;
+      color: var(--white);
+    }
+
+    .portfolio__content span {
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      opacity: 0.8;
+    }
+
+    .portfolio__content p {
+      margin-top: 0.8rem;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    @media (width > 768px) {
+      .portfolio h2 {
+        font-size: 3.5rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- PREMIUM NAVIGATION (SAME AS HOME & SERVICE) -->
+  <nav>
+  <div class="nav__header">
+    <div class="nav__logo">
+      <a href="index.html">
+        <img src="transparent logo.png" alt="PR logo">
+      </a>
+    </div>
+
+    <div class="nav__menu__btn" id="menu-btn">
+      <i class="ri-menu-4-line"></i>
+    </div>
+  </div>
+
+  <ul class="nav__links" id="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="service.html">SERVICE</a></li>
+    <li><a href="portfolio.html">PORTFOLIO</a></li>
+    <li><a href="contactus.html">CONTACT US</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+  </ul>
+</nav>
+
+
+  <!-- PORTFOLIO SECTION -->
+  <section class="portfolio">
+    <h2>Our Work</h2>
+    <p>
+      We don’t chase viral moments — we build content systems that bring
+      consistent leads, authority, and real revenue for local brands.
+    </p>
+
+    <div class="portfolio__grid">
+      <div class="portfolio__card">
+        <img src="Local fitness brand.jpg" alt="Project 1">
+        <div class="portfolio__content">
+          <h4>Fitness Brand</h4>
+          <span>Reels • Lead Generation</span>
+          <p>
+            Increased DM inquiries by 3× in 30 days using short-form
+            content optimized for local discovery.
+          </p>
+        </div>
+      </div>
+
+      <div class="portfolio__card">
+        <img src="real estate agency.jpg" alt="Project 2">
+        <div class="portfolio__content">
+          <h4>Mobile Stores</h4>
+          <span>TikTok • Brand Authority</span>
+          <p>
+            Positioned the client as the go-to realtor in their city
+            through consistent educational videos.
+          </p>
+        </div>
+      </div>
+
+      <div class="portfolio__card">
+        <img src="hotels and restaurents.jpg" alt="Project 3">
+        <div class="portfolio__content">
+          <h4>Hotels and Restaurents</h4>
+          <span>Shorts • Conversions</span>
+          <p>
+            Turned views into booked calls using strategic hooks,
+            CTAs, and content structure.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Prime Reach. All rights reserved.
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script defer src="main.js"></script>
+
+
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Testimonials | Prime Reach</title>
+
+  <!-- Remix Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+
+  <!-- Main Styles -->
+  <link rel="stylesheet" href="styles.css" />
+
+  <style>
+    /* Testimonials Page Styling */
+    .testimonials {
+      max-width: 1200px;
+      margin: auto;
+      padding: 6rem 1rem 4rem;
+      text-align: center;
+    }
+
+    .testimonials h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 1rem;
+    }
+
+    .testimonials p {
+      color: var(--text-dark);
+      opacity: 0.85;
+      max-width: 700px;
+      margin: 0 auto 4rem;
+      line-height: 1.7;
+    }
+
+    .testimonial__grid {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+
+    .testimonial__card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 2.5rem 2rem;
+      border-radius: 1.5rem;
+      text-align: left;
+      transition: transform 0.3s ease, background 0.3s ease;
+    }
+
+    .testimonial__card:hover {
+      transform: translateY(-8px);
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .testimonial__card i {
+      font-size: 2rem;
+      color: var(--primary-color);
+      margin-bottom: 1rem;
+    }
+
+    .testimonial__card p {
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .testimonial__card h4 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .testimonial__card span {
+      font-size: 0.85rem;
+      opacity: 0.75;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+  <div class="nav__header">
+    <div class="nav__logo">
+      <a href="index.html">
+        <img src="transparent logo.png" alt="PR logo">
+      </a>
+    </div>
+
+    <div class="nav__menu__btn" id="menu-btn">
+      <i class="ri-menu-4-line"></i>
+    </div>
+  </div>
+
+  <ul class="nav__links" id="nav-links">
+    <li><a href="index.html">HOME</a></li>
+    <li><a href="service.html">SERVICE</a></li>
+    <li><a href="portfolio.html">PORTFOLIO</a></li>
+    <li><a href="contactus.html">CONTACT US</a></li>
+    <li><a href="testimonials.html">TESTIMONIALS</a></li>
+  </ul>
+</nav>
+
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials">
+    <h1>What Our Clients Say</h1>
+    <p>
+      Real feedback from real businesses who turned short-form content
+      into actual customers and consistent growth.
+    </p>
+
+    <div class="testimonial__grid">
+      <div class="testimonial__card">
+        <i class="ri-double-quotes-l"></i>
+        <p>
+          Prime Reach completely changed how we approach content.
+          We went from random posting to getting DMs weekly.
+        </p>
+        <h4>Sarah M.</h4>
+        <span>Local Fitness Studio</span>
+      </div>
+
+      <div class="testimonial__card">
+        <i class="ri-double-quotes-l"></i>
+        <p>
+          No fluff. Just strategy that actually works.
+          Best decision we made for our brand.
+        </p>
+        <h4>James R.</h4>
+        <span>Real Estate Consultant</span>
+      </div>
+
+      <div class="testimonial__card">
+        <i class="ri-double-quotes-l"></i>
+        <p>
+          Our videos finally make sense.
+          Engagement is up, and so are bookings.
+        </p>
+        <h4>Emily T.</h4>
+        <span>Beauty & Wellness Brand</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 Prime Reach. All rights reserved.
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script defer src="main.js"></script>
+
+ 
+
+</body>
+</html>
